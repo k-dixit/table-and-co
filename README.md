@@ -162,6 +162,24 @@ server/
 - Keep `node_modules/`, `.env` files, secrets and generated build output out of Git.
 - Check asset paths and backend configuration when moving the project to another machine.
 
+
+## Contributors
+
+Table & Co. was developed as a collaborative university project.
+
+| Name | GitHub Profile |
+|------|----------------|
+| Keshav Dixit | [@k-dixit](https://github.com/k-dixit) |
+| Team Member 2 | [@username2](https://github.com/username2) |
+| Team Member 3 | [@username3](https://github.com/username3) |
+
+### Team Contributions
+
+- Frontend development and UI/UX design
+- Backend API development and database integration
+- React implementation, testing and documentation
+
+
 ## License
 
 Licensed under the [MIT License](LICENSE).
