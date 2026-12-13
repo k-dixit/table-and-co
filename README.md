@@ -171,7 +171,7 @@ Table & Co. was developed as a collaborative university project.
 |------|----------------|
 | Keshav Dixit | [@k-dixit](https://github.com/k-dixit) |
 | Priyanjal Rana | [@Priyanjal](https://github.com/priyanjal-ai) |
-| Team Member 3 | [@aasthaguptaa06(https://github.com/aasthaguptaa06)|
+| Team Member 3 | [@aasthaguptaa06](https://github.com/aasthaguptaa06)|
 
 ### Team Contributions
 
